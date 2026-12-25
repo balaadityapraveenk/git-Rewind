@@ -1,0 +1,26 @@
+{
+  "name": "git-rewind",
+  "version": "1.0.0",
+  "description": "Interactive Git Time-Machine TUI — scrub through any repository or file history like a video player.",
+  "type": "module",
+  "bin": {
+    "git-rewind": "./bin/git-rewind.js"
+  },
+  "scripts": {
+    "start": "node ./bin/git-rewind.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "git",
+    "tui",
+    "cli",
+    "time-machine",
+    "history",
+    "diff",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
